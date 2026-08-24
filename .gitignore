@@ -1,0 +1,13 @@
+# Binaries & output
+*.exe
+*.exe;
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+_examples/cli/output.html
+
+# IDEs
+.idea/
+.vscode/
